@@ -22,6 +22,9 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
 
+      - name: Générer le scaffolding natif Android manquant
+        run: flutter create --platforms=android .
+
       - name: Installer les dépendances
         run: flutter pub get
 
