@@ -19,8 +19,8 @@ class ProductRepository {
     await Future.delayed(const Duration(milliseconds: 900));
 
     if (simulateError) {
-      throw ProductRepositoryException(
-        "Impossible de récupérer le catalogue. Vérifiez votre connexion et réessayez.",
+      throw const ProductRepositoryException(
+        'Impossible de récupérer le catalogue. Vérifiez votre connexion et réessayez.',
       );
     }
 

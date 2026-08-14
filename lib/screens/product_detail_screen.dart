@@ -77,7 +77,7 @@ class ProductDetailScreen extends ConsumerWidget {
                       const SizedBox(height: 10),
                       Row(
                         children: [
-                          Icon(Icons.star_rounded, size: 18, color: AppColors.amber),
+                          const Icon(Icons.star_rounded, size: 18, color: AppColors.amber),
                           const SizedBox(width: 4),
                           Text('${product.rating}', style: Theme.of(context).textTheme.bodyMedium),
                           const SizedBox(width: 12),
